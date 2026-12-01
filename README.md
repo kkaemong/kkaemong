@@ -112,4 +112,4 @@
 ## Contact
 * Email: **junemay31@naver.com**
 * Blog: **[Velog](https://velog.io/@junemay31/posts)**
-* Portfolio: **https://portpolio-ruddy-beta.vercel.app/**
+* Portfolio: **https://jumemay31-portfolio.vercel.app/simple**
